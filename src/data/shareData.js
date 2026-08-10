@@ -1,9 +1,9 @@
-import artificialCost from '../assets/share-list/artificial-analysis-intelligence-cost.png'
-import arenaCoding from '../assets/share-list/arena-coding.jpg'
-import appStorePrice from '../assets/share-list/app-store-price-chatgpt.jpg'
-import codexRadar from '../assets/share-list/codex-radar.jpg'
-import codexBarOfficial from '../assets/share-list/codexbar.png'
-import codexBarUsage from '../assets/share-list/codexbar-real-usage.png'
+import artificialCost from '../assets/share-list/artificial-analysis-intelligence-cost.webp'
+import arenaCoding from '../assets/share-list/arena-coding.webp'
+import appStorePrice from '../assets/share-list/app-store-price-chatgpt.webp'
+import codexRadar from '../assets/share-list/codex-radar.webp'
+import codexBarOfficial from '../assets/share-list/codexbar.webp'
+import codexBarUsage from '../assets/share-list/codexbar-real-usage.webp'
 
 export const featuredTools = [
   {
@@ -30,8 +30,8 @@ export const featuredTools = [
     bestFor: '看实际回答偏好，比较编程对话体验',
     image: arenaCoding,
     imageAlt: 'Arena 编程类文本模型排行榜',
-    imageWidth: 1920,
-    imageHeight: 934,
+    imageWidth: 1200,
+    imageHeight: 584,
     tone: 'violet',
   },
 ]
@@ -46,8 +46,8 @@ export const dataTools = [
     note: '页面并非 Apple 或 OpenAI 官方；价格仅供参考，实际价格以 App Store 为准。',
     image: appStorePrice,
     imageAlt: 'ChatGPT App Store 全球订阅价格对比页面',
-    imageWidth: 1920,
-    imageHeight: 934,
+    imageWidth: 1200,
+    imageHeight: 584,
   },
   {
     id: 'codex-radar',
@@ -58,8 +58,8 @@ export const dataTools = [
     note: '适合观察模型在真实开源仓库任务中的能力；榜单数据会持续更新。',
     image: codexRadar,
     imageAlt: '分布式雷达 Codex 站实时评测看板',
-    imageWidth: 1905,
-    imageHeight: 871,
+    imageWidth: 1200,
+    imageHeight: 548,
   },
 ]
 
@@ -75,7 +75,7 @@ export const codexBar = {
   usageImage: codexBarUsage,
   usageAlt: 'CodexBar 实际使用中的周额度、费用和 Token 用量',
   usageWidth: 328,
-  usageHeight: 689,
+  usageHeight: 690,
 }
 
 export const skills = [
