@@ -16,11 +16,11 @@
 
 **源网址：** [artificialanalysis.ai](https://artificialanalysis.ai/)
 
-![Artificial Analysis 首页与模型指标卡片](./assets/share-list/artificial-analysis.jpg)
+![Artificial Analysis 首页与模型指标卡片](./src/assets/share-list/artificial-analysis.jpg)
 
 _截图来源：Artificial Analysis 官网。_
 
-![Artificial Analysis 模型智能指数与单任务成本对比](./assets/share-list/artificial-analysis-intelligence-cost.png)
+![Artificial Analysis 模型智能指数与单任务成本对比](./src/assets/share-list/artificial-analysis-intelligence-cost.png)
 
 _补充截图：智能指数与单任务成本的关系；越靠近左上方，通常代表效果更强、单任务成本更低。_
 
@@ -34,7 +34,7 @@ _补充截图：智能指数与单任务成本的关系；越靠近左上方，�
 
 **源网址：** [arena.ai/leaderboard/text/coding](https://arena.ai/leaderboard/text/coding)
 
-![Arena 编程类文本模型排行榜](./assets/share-list/arena-coding.jpg)
+![Arena 编程类文本模型排行榜](./src/assets/share-list/arena-coding.jpg)
 
 _截图来源：Arena 官网；排名与票数会实时变化。_
 
@@ -57,7 +57,7 @@ _截图来源：Arena 官网；排名与票数会实时变化。_
 
 **源网址：** [appstoreprice.org/zh/apps/6448311069](https://appstoreprice.org/zh/apps/6448311069)
 
-![ChatGPT App Store 全球订阅价格对比](./assets/share-list/app-store-price-chatgpt.jpg)
+![ChatGPT App Store 全球订阅价格对比](./src/assets/share-list/app-store-price-chatgpt.jpg)
 
 _截图来源：App Store Price；页面并非 Apple 或 OpenAI 官方，价格仅供参考，实际价格以 App Store 为准。_
 
@@ -69,7 +69,7 @@ _截图来源：App Store Price；页面并非 Apple 或 OpenAI 官方，价格�
 
 **源网址：** [deng.codexradar.com](https://deng.codexradar.com/)
 
-![分布式雷达 Codex 站实时评测看板](./assets/share-list/codex-radar.jpg)
+![分布式雷达 Codex 站实时评测看板](./src/assets/share-list/codex-radar.jpg)
 
 _截图来源：分布式雷达 Codex 站；榜单数据会持续更新。_
 
@@ -85,11 +85,11 @@ _截图来源：分布式雷达 Codex 站；榜单数据会持续更新。_
 
 **源网址：** [github.com/steipete/CodexBar](https://github.com/steipete/CodexBar)
 
-![CodexBar 菜单栏额度与花费面板](./assets/share-list/codexbar.png)
+![CodexBar 菜单栏额度与花费面板](./src/assets/share-list/codexbar.png)
 
 _图片来源：CodexBar 官方仓库。_
 
-![CodexBar 实际使用中的额度、费用与 Token 用量面板](./assets/share-list/codexbar-real-usage.png)
+![CodexBar 实际使用中的额度、费用与 Token 用量面板](./src/assets/share-list/codexbar-real-usage.png)
 
 _补充截图：实际使用中的 CodexBar，可直接查看周额度、近期费用、Token 用量和重置时间。_
 

@@ -21,7 +21,7 @@ npm run preview
 ## 内容与图片
 
 - 页面内容整理自 [`share-list.md`](./share-list.md)。
-- 图片位于 [`assets/share-list`](./assets/share-list)。
+- 图片位于 [`src/assets/share-list`](./src/assets/share-list)，由 Vite 处理并写入构建产物。
 - 网站数据集中维护在 [`src/data/shareData.js`](./src/data/shareData.js)。
 
 ## 发布到 GitHub Pages
