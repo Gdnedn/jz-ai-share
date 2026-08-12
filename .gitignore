@@ -3,3 +3,9 @@ dist
 .DS_Store
 *.local
 .vite
+
+# 默认忽略工具目录
+.claude/*
+.codex/*
+.pi/*
+

@@ -1,12 +1,13 @@
 <script setup>
 import { ref } from 'vue'
-import { codexBar, dataTools, featuredTools, skills } from './data/shareData'
+import { codexBar, contentRecommendations, dataTools, featuredTools, skills } from './data/shareData'
 
 const navItems = [
   { label: '模型对比', href: '#compare' },
   { label: '网站', href: '#websites' },
   { label: '工具', href: '#tools' },
   { label: 'Skills', href: '#skills' },
+  { label: '内容推荐', href: '#content' },
 ]
 
 const quickLinks = [
@@ -17,6 +18,7 @@ const quickLinks = [
 ]
 
 const externalLabel = '（在新标签页打开）'
+const curatedCount = featuredTools.length + dataTools.length + skills.length + contentRecommendations.length + 1
 const previewDialog = ref(null)
 const previewImage = ref({ src: '', alt: '', width: 1, height: 1 })
 
@@ -48,14 +50,14 @@ function closeOnBackdrop(event) {
         <a v-for="item in navItems" :key="item.href" :href="item.href">{{ item.label }}</a>
       </nav>
 
-      <span class="header-count">8 项精选</span>
+      <span class="header-count">{{ curatedCount }} 项精选</span>
     </div>
   </header>
 
   <main id="main-content">
     <section id="top" class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow">AI 工具清单 · 8 项</p>
+        <p class="eyebrow">AI 工具清单 · {{ curatedCount }} 项</p>
         <h1 id="hero-title">饺子铺的AI工具箱</h1>
         <p class="hero-intro">
           这里只分享经过长期使用、最终留在我工作流里的工具、网站和 Skill。
@@ -276,6 +278,66 @@ function closeOnBackdrop(event) {
           <p>{{ skill.description }}</p>
           <p class="skill-best"><span>适合：</span>{{ skill.bestFor }}</p>
         </article>
+      </div>
+    </section>
+
+    <section id="content" class="section content-section" aria-labelledby="content-title">
+      <div class="shell">
+        <header class="section-heading inline-heading">
+          <div>
+            <p class="eyebrow">内容推荐</p>
+            <h2 id="content-title">读一篇实践，关注一位资讯博主。</h2>
+          </div>
+          <p>前者优化 Codex 子代理协作，后者持续日更分享 AI 资讯。</p>
+        </header>
+
+        <div class="recommendation-grid">
+          <article
+            v-for="recommendation in contentRecommendations"
+            :id="recommendation.id"
+            :key="recommendation.id"
+            class="recommendation-card"
+          >
+            <figure class="recommendation-image">
+              <button
+                class="image-preview-button"
+                type="button"
+                :aria-label="`放大查看：${recommendation.imageAlt}`"
+                @click="openPreview(
+                  recommendation.image,
+                  recommendation.imageAlt,
+                  recommendation.imageWidth,
+                  recommendation.imageHeight,
+                )"
+              >
+                <img
+                  :src="recommendation.image"
+                  :alt="recommendation.imageAlt"
+                  :width="recommendation.imageWidth"
+                  :height="recommendation.imageHeight"
+                  loading="lazy"
+                />
+              </button>
+            </figure>
+            <div class="recommendation-content">
+              <div class="recommendation-meta">
+                <span>{{ recommendation.type }}</span>
+                <span>{{ recommendation.meta }}</span>
+              </div>
+              <h3>{{ recommendation.name }}</h3>
+              <p>{{ recommendation.summary }}</p>
+              <a
+                class="text-link"
+                :href="recommendation.url"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {{ recommendation.linkLabel }} <span aria-hidden="true">↗</span>
+                <span class="sr-only">{{ externalLabel }}</span>
+              </a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   </main>

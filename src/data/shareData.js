@@ -4,6 +4,8 @@ import appStorePrice from '../assets/share-list/app-store-price-chatgpt.webp'
 import codexRadar from '../assets/share-list/codex-radar.webp'
 import codexBarOfficial from '../assets/share-list/codexbar.webp'
 import codexBarUsage from '../assets/share-list/codexbar-real-usage.webp'
+import codexSubagentPractice from '../assets/share-list/codex-subagent-practice.webp'
+import juyaAiNews from '../assets/share-list/juya-ai-news.webp'
 
 export const featuredTools = [
   {
@@ -104,3 +106,34 @@ export const skills = [
     bestFor: '熟悉开发流程、只想快速获取结论的人',
   },
 ]
+
+export const contentRecommendations = [
+  {
+    id: "juya-ai-news",
+    type: "资讯博主",
+    name: "橘鸦Juya",
+    meta: "哔哩哔哩",
+    summary:
+      "持续日更分享 AI 资讯博主，最新模型、codex 重置消息、AI 相关工具和应用。",
+    url: "https://space.bilibili.com/285286947",
+    linkLabel: "访问主页",
+    image: juyaAiNews,
+    imageAlt: "橘鸦Juya 的哔哩哔哩个人主页与 AI 资讯视频列表",
+    imageWidth: 1600,
+    imageHeight: 993,
+  },
+  {
+    id: "codex-subagent-practice",
+    type: "实践文章",
+    name: "减少上下文腐烂的 Codex 子代理实践",
+    meta: "作者 · MotorwaySouth",
+    summary:
+      "讲解 Codex MultiAgent V2 的子代理配置、并发与等待策略，以及如何减少主代理上下文腐烂。",
+    url: "https://linux.do/t/topic/2578075",
+    linkLabel: "阅读原文",
+    image: codexSubagentPractice,
+    imageAlt: "MotorwaySouth 发布的减少上下文腐烂的 Codex 子代理实践文章页面",
+    imageWidth: 1448,
+    imageHeight: 1394,
+  },
+];

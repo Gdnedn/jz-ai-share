@@ -145,7 +145,8 @@ button:focus-visible,
 .featured-card,
 .website-card > *,
 .tool-layout > *,
-.skill-card {
+.skill-card,
+.recommendation-card > * {
   min-width: 0;
 }
 
@@ -679,6 +680,76 @@ button:focus-visible,
   font-weight: 700;
 }
 
+.content-section {
+  background: #e6e1d6;
+  border-top: 1px solid var(--line);
+}
+
+.recommendation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.recommendation-card {
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+  flex-direction: column;
+  background: var(--paper-light);
+  border: 1px solid var(--ink);
+}
+
+.recommendation-image {
+  overflow: hidden;
+  border-bottom: 1px solid var(--ink);
+}
+
+.recommendation-image img {
+  width: 100%;
+  aspect-ratio: 1.62;
+  object-fit: cover;
+  object-position: left top;
+}
+
+.recommendation-content {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+  overflow-wrap: anywhere;
+}
+
+.recommendation-meta {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 12px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.recommendation-content h3 {
+  margin-top: 20px;
+  font-size: clamp(1.55rem, 2.7vw, 2.35rem);
+}
+
+.recommendation-content > p {
+  margin-top: 14px;
+  color: #4f4e47;
+  font-size: 0.9rem;
+}
+
+.recommendation-content .text-link {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
 .site-footer {
   padding-block: 28px calc(28px + env(safe-area-inset-bottom));
   color: var(--paper-light);
@@ -810,7 +881,8 @@ button:focus-visible,
 
   .quick-grid,
   .featured-grid,
-  .website-grid {
+  .website-grid,
+  .recommendation-grid {
     grid-template-columns: 1fr;
   }
 
@@ -828,7 +900,8 @@ button:focus-visible,
 
   .featured-card,
   .website-content,
-  .skill-card {
+  .skill-card,
+  .recommendation-content {
     padding: 20px;
   }
 
